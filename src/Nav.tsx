@@ -1,11 +1,11 @@
 import { FaLeaf } from "react-icons/fa"
  function Nav(){
     return(   
-        <header className="bg-green-100 flex h-24 p-8 gap-8">
+        <header className="bg-green-100 flex h-24 p-8 gap-8 ">
 
             <div className=" px-8">
                 
-                <h1 className="text-2xl font-semibold text-green-950">EcoBuild</h1>
+                <h1 className="text-sm font-semibold text-green-950">EcoBuild</h1>
                 <p className="text-green-900 text-sm ">Building a Greener Tomorrow</p>
             </div>
       <ul className="flex gap-4 text-black hover:text-green-700">
@@ -17,7 +17,7 @@ import { FaLeaf } from "react-icons/fa"
         <li><a href="/Resources">Resources</a></li>
         <li><a href="/contact">Contact</a></li>
       </ul>
-      <button className="bg-green-900 flex gap-2 text-white px-4 rounded-2xl hover:bg-green-600">Get A Quote <FaLeaf /></button>
+      <button className="bg-green-900 flex gap-2 text-white px-4 rounded-2xl hover:bg-green-600">Get A Quote <FaLeaf className="p-2  text-3xl" /></button>
       </header>
     )
  }
